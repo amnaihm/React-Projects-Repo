@@ -9,3 +9,6 @@ https://github.com/amnaihm/React-Contact-Us-Page
 
 #React-Quiz App
 https://github.com/amnaihm/React-Quiz-App
+
+#React-Redux Counter App
+https://github.com/amnaihm/React-Redux-App
